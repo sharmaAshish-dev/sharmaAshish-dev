@@ -44,27 +44,27 @@
 <text x="416" y="374" font-size="14" fill="#953800" xml:space="preserve">Repos<tspan fill="#afb8c1"> ...... </tspan><tspan fill="#0a3069">16</tspan></text>
 <text x="416" y="396" font-size="14" fill="#953800" xml:space="preserve">Stars<tspan fill="#afb8c1"> ...... </tspan><tspan fill="#0a3069">9</tspan></text>
 <text x="416" y="418" font-size="14" fill="#953800" xml:space="preserve">Followers<tspan fill="#afb8c1"> .. </tspan><tspan fill="#0a3069">11</tspan></text>
-<text x="416" y="440" font-size="14" fill="#953800" xml:space="preserve">Contribs<tspan fill="#afb8c1"> ... </tspan><tspan fill="#0a3069">1938 in the last year</tspan></text>
+<text x="416" y="440" font-size="14" fill="#953800" xml:space="preserve">Contribs<tspan fill="#afb8c1"> ... </tspan><tspan fill="#0a3069">1939 in the last year</tspan></text>
 <text x="24" y="506" font-size="14" fill="#1f2328" font-weight="bold">most used languages <tspan fill="#afb8c1">────────────────────────────────────────────────────────────────────────────</tspan></text>
 <text x="24" y="532" font-size="14" fill="#953800">Dart</text>
 <rect x="160" y="522" width="620" height="10" rx="3" fill="#d0d7de"/>
-<rect x="160" y="522" width="256.2" height="10" rx="3" fill="#0a3069"/>
-<text x="796" y="532" font-size="14" fill="#1f2328">41.3%</text>
+<rect x="160" y="522" width="254.9" height="10" rx="3" fill="#0a3069"/>
+<text x="796" y="532" font-size="14" fill="#1f2328">41.1%</text>
 <text x="24" y="552" font-size="14" fill="#953800">Java</text>
 <rect x="160" y="542" width="620" height="10" rx="3" fill="#d0d7de"/>
-<rect x="160" y="542" width="209.3" height="10" rx="3" fill="#0a3069"/>
-<text x="796" y="552" font-size="14" fill="#1f2328">33.8%</text>
+<rect x="160" y="542" width="208.3" height="10" rx="3" fill="#0a3069"/>
+<text x="796" y="552" font-size="14" fill="#1f2328">33.6%</text>
 <text x="24" y="572" font-size="14" fill="#953800">TypeScript</text>
 <rect x="160" y="562" width="620" height="10" rx="3" fill="#d0d7de"/>
-<rect x="160" y="562" width="115.4" height="10" rx="3" fill="#0a3069"/>
-<text x="796" y="572" font-size="14" fill="#1f2328">18.6%</text>
+<rect x="160" y="562" width="114.9" height="10" rx="3" fill="#0a3069"/>
+<text x="796" y="572" font-size="14" fill="#1f2328">18.5%</text>
 <text x="24" y="592" font-size="14" fill="#953800">CSS</text>
 <rect x="160" y="582" width="620" height="10" rx="3" fill="#d0d7de"/>
-<rect x="160" y="582" width="23.2" height="10" rx="3" fill="#0a3069"/>
+<rect x="160" y="582" width="23.1" height="10" rx="3" fill="#0a3069"/>
 <text x="796" y="592" font-size="14" fill="#1f2328">3.7%</text>
 <text x="24" y="612" font-size="14" fill="#953800">HTML</text>
 <rect x="160" y="602" width="620" height="10" rx="3" fill="#d0d7de"/>
-<rect x="160" y="602" width="5.5" height="10" rx="3" fill="#0a3069"/>
+<rect x="160" y="602" width="5.4" height="10" rx="3" fill="#0a3069"/>
 <text x="796" y="612" font-size="14" fill="#1f2328">0.9%</text>
 <text x="24" y="644" font-size="13" fill="#afb8c1">$ never spend 6 minutes doing by hand what you can spend 6 hours failing to automate</text>
 </svg>
